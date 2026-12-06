@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 品牌色（浅色/深色通用，深色版在 values-night 覆盖） -->
+    <color name="brand">#2563EB</color>
+    <color name="brand_dark">#1D4ED8</color>
+    <color name="text_on_brand">#FFFFFF</color>
+
+    <!-- 语义色：浅色模式 -->
+    <color name="bg_page">#F8FAFC</color>
+    <color name="bg_card">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_tertiary">#94A3B8</color>
+    <color name="status_bg">#E0EAFF</color>
+    <color name="status_text">#1D4ED8</color>
+</resources>

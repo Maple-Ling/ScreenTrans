@@ -1,0 +1,34 @@
+<Window x:Class="ScreenTrans.SelectionWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        Topmost="True"
+        ShowInTaskbar="False"
+        ResizeMode="NoResize"
+        WindowStartupLocation="Manual"
+        Cursor="Cross">
+
+    <Grid>
+        <Canvas x:Name="Root" Background="Transparent">
+            <!-- 四块蒙版把选区挖空 -->
+            <Rectangle x:Name="ShadeTop" Fill="#8C000000" />
+            <Rectangle x:Name="ShadeBottom" Fill="#8C000000" />
+            <Rectangle x:Name="ShadeLeft" Fill="#8C000000" />
+            <Rectangle x:Name="ShadeRight" Fill="#8C000000" />
+
+            <!-- 选区边框 -->
+            <Border x:Name="SelectionBorder" BorderBrush="#2563EB" BorderThickness="2"
+                    Visibility="Collapsed" />
+        </Canvas>
+
+        <!-- 顶部提示，不拦截鼠标 -->
+        <Border x:Name="HintPanel" Background="#E6111827" CornerRadius="10"
+                Padding="18,10" VerticalAlignment="Top" HorizontalAlignment="Center"
+                Margin="0,40,0,0" IsHitTestVisible="False">
+            <TextBlock Text="拖动鼠标选择要翻译的区域 · Esc 取消"
+                       Foreground="White" FontSize="14" />
+        </Border>
+    </Grid>
+</Window>

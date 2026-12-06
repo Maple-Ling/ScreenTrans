@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 深色模式：覆盖 values/colors.xml 的同名颜色 -->
+    <color name="brand">#60A5FA</color>
+    <color name="brand_dark">#3B82F6</color>
+    <color name="text_on_brand">#0B1220</color>
+
+    <color name="bg_page">#0B1220</color>
+    <color name="bg_card">#16213A</color>
+    <color name="text_primary">#F1F5F9</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_tertiary">#7C8AA5</color>
+    <color name="status_bg">#1E3A8A</color>
+    <color name="status_text">#BFDBFE</color>
+</resources>

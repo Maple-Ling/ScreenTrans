@@ -1,0 +1,36 @@
+#!/bin/sh
+# Gradle wrapper 启动脚本（POSIX，兼容 AndroidIDE / Termux 环境）
+
+set -e
+
+PRG="$0"
+while [ -h "$PRG" ]; do
+    ls=$(ls -ld "$PRG")
+    link=$(expr "$ls" : '.*-> \(.*\)$')
+    case "$link" in
+        /*) PRG="$link" ;;
+        *)  PRG=$(dirname "$PRG")/"$link" ;;
+    esac
+done
+APP_HOME=$(cd "$(dirname "$PRG")" && pwd)
+
+CLASSPATH="$APP_HOME/gradle/wrapper/gradle-wrapper.jar"
+if [ ! -f "$CLASSPATH" ]; then
+    echo "错误: 找不到 $CLASSPATH" >&2
+    exit 1
+fi
+
+if [ -n "$JAVA_HOME" ] && [ -x "$JAVA_HOME/bin/java" ]; then
+    JAVACMD="$JAVA_HOME/bin/java"
+elif command -v java >/dev/null 2>&1; then
+    JAVACMD=java
+else
+    echo "错误: 找不到 java，请先安装 JDK 17 并在 AndroidIDE 里设置 JAVA_HOME" >&2
+    exit 1
+fi
+
+exec "$JAVACMD" \
+    $DEFAULT_JVM_OPTS $JAVA_OPTS $GRADLE_OPTS \
+    "-Dorg.gradle.appname=gradlew" \
+    -classpath "$CLASSPATH" \
+    org.gradle.wrapper.GradleWrapperMain "$@"

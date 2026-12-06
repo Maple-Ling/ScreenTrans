@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">无界翻译</string>
+    <string name="float_hint">点一下翻译屏幕，长按进设置</string>
+    <string name="btn_overlay">1. 授予悬浮窗权限</string>
+    <string name="btn_auth">2. 授权录屏（只需一次）</string>
+    <string name="btn_float">3. 开启悬浮按钮</string>
+    <string name="btn_hide">关闭悬浮按钮</string>
+    <string name="need_overlay">请先开启「显示在其他应用上层」权限</string>
+    <string name="tile_hint">无界翻译开关</string>
+
+    <string-array name="lang_names">
+        <item>简体中文</item>
+        <item>繁體中文</item>
+        <item>English</item>
+        <item>日本語</item>
+        <item>한국어</item>
+        <item>Русский</item>
+    </string-array>
+</resources>

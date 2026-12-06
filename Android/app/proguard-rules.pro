@@ -1,0 +1,3 @@
+-keep class com.google.mlkit.** { *; }
+-dontwarn com.google.mlkit.**
+-keepclassmembers class com.screentrans.** { *; }
